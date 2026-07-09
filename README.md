@@ -1,4 +1,10 @@
 # GitHub: How Developers Keep Big Ideas From Getting Lost
+
+<div align="center">
+<img width="1672" height="941" alt="gtihub" src="https://github.com/user-attachments/assets/5ea69a29-7b9f-4ee5-982b-c5c1a63d9bb7" />
+</div>
+<br>
+
 Big ideas often start small. A developer thinks of a new feature, a team discusses a better user flow, or someone notices a bug that could become a bigger problem later. Without a proper system, these ideas can disappear inside chat messages, messy folders, forgotten notes, or unfinished files. This is where GitHub becomes more than just a place to store code.
 
 For developers, GitHub helps turn scattered ideas into organized projects. It gives teams a clear space where code, tasks, updates, feedback, and improvements can stay connected. Instead of guessing where something went, developers can go back to one platform and see what happened, who worked on it, and what still needs to be done.
